@@ -12,3 +12,5 @@ If you want to add the shortcode in your template, use the following PHP code:
 ```php
 <?php echo do_shortcode('[choobs-wp-mailchimp id="YOUR_FORM_ID"]'); ?>
 ```
+
+[&laquo; Create Subscription Form(s)](https://github.com/choobs/choobs-wp-mailchimp/wiki/Add-Edit-Subscription-Form)
