@@ -7,3 +7,5 @@ Provide the API key for your Mailchimp account. This will link the site with Mai
 
 **Disable SSL Verification:**  
 This field is to determine whether to disable local SSL verification. It is recommended not to disable but in some server configurations Mailchimp fail to verify the identity and API requests fail.
+
+Next: [Create Subscription Form(s)](https://github.com/choobs/choobs-wp-mailchimp/wiki/Add-Edit-Subscription-Form)
