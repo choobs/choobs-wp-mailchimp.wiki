@@ -20,3 +20,5 @@ Add the HTML of the subscription form here. You have complete freedom over the d
 
 **Form Status**  
 You can choose to disable a published form or make a draft and choose to publish later.
+
+[&laquo; Setup Mailchimp](https://github.com/choobs/choobs-wp-mailchimp/wiki/Setting-Up-Mailchimp) | [Show the form using widget/shortcode &raquo;](https://github.com/choobs/choobs-wp-mailchimp/wiki/Show-Subscription-Form)
